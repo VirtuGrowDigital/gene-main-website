@@ -32,6 +32,7 @@ import elisaHcv from "../assets/images/HCV.jpeg";
 import dengue from "../assets/images/denguens1.jpg";
 
 import ManufacturingSection from "../components/ManufacturingSection";
+import SEO from "../components/SEO";
 
 export default function Products() {
   const [search, setSearch] = useState("");
@@ -354,6 +355,11 @@ export default function Products() {
 
   return (
     <>
+    <SEO
+        title="Diagnostic Test Kits & IVD Products | GeneBio Healthcare"
+        description="Explore GeneBio Healthcare's diagnostic product portfolio, including rapid test kits, ELISA assays, biochemistry reagents and laboratory diagnostic solutions."
+        canonical="/products"
+      />
       <Navbar />
 
       <ProductHero />

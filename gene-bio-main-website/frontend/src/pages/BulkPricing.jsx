@@ -1,3 +1,4 @@
+
 import { useEffect } from "react";
 
 import BulkPricingHero from "../components/BulkPricingHero";
@@ -9,6 +10,8 @@ import DistributionMap from "../components/DistributionMap";
 import BulkFAQ from "../components/BulkFAQ";
 import BulkCTA from "../components/BulkCTA";
 import Footer from "../components/Footer";
+
+import SEO from "../components/SEO";
 
 export default function GetBulkPricing() {
   useEffect(() => {
@@ -22,7 +25,6 @@ export default function GetBulkPricing() {
             block: "start",
           });
 
-          // Remove the hash after scrolling
           window.history.replaceState(
             null,
             "",
@@ -35,14 +37,29 @@ export default function GetBulkPricing() {
 
   return (
     <>
+      <SEO
+        title="Bulk Diagnostic Kit Pricing & Enquiries | GeneBio Healthcare"
+        description="Contact GeneBio Healthcare for bulk diagnostic kit pricing, product requirements, institutional enquiries and diagnostic product supply opportunities."
+        canonical="/get-bulk-pricing"
+        keywords="Bulk Diagnostic Kit Pricing, Diagnostic Kit Bulk Orders, IVD Products Supplier India, Diagnostic Products Supplier, Medical Diagnostic Products"
+      />
+
       <BulkPricingHero />
+
       <BenefitsGrid />
+
       <BulkInquirySection />
+
       <ManufacturingHighlight />
+
       <CertificationStrip />
+
       <DistributionMap />
+
       <BulkFAQ />
+
       <BulkCTA />
+
       <Footer />
     </>
   );
